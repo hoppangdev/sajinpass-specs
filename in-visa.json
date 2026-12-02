@@ -22,7 +22,7 @@
     "requireColour": true,
     "borderless": true,
     "manual": ["hairLine", "takenWithin6Months"],
-    "manualByChannel": { "online": ["noGlasses", "fullHeadCentered"], "print": ["eyesUncovered"] }
+    "manualByChannel": { "online": ["noGlasses", "fullHeadCentered"], "regularVisaOnline": ["fullHeadCentered"], "print": ["eyesUncovered"] }
   },
   "digital": {
     "px": [600, 600],
