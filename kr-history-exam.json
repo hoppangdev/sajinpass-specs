@@ -18,6 +18,7 @@
     "expression": true,
     "background": true,
     "shadow": true,
+    "requireColour": true,
     "manual": ["crownLine", "glasses", "noHat", "takenWithin6Months"]
   },
   "digital": {
@@ -27,6 +28,7 @@
     "format": "jpeg",
     "accept": ["jpeg", "gif"],
     "maxKB": 200,
+    "recommendedMaxKB": 3000,
     "dpi": 102,
     "unofficial": ["range", "maxKB", "dpi"]
   },
