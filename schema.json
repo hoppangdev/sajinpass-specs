@@ -311,15 +311,10 @@
         "examUploads": {
           "type": "object",
           "required": ["professional", "correction"],
-          "propertyNames": { "enum": ["professional", "correction"] },
-          "additionalProperties": {
-            "type": "object",
-            "required": ["accept"],
-            "additionalProperties": false,
-            "properties": {
-              "accept": { "$ref": "#/properties/digital/properties/accept" },
-              "minDpi": { "$ref": "#/properties/digital/properties/officialMinDpi" }
-            }
+          "additionalProperties": false,
+          "properties": {
+            "professional": { "$ref": "#/$defs/examUpload" },
+            "correction": { "$ref": "#/$defs/examUpload" }
           }
         },
         "sRGB": { "type": "boolean" },
@@ -702,6 +697,15 @@
     }
   },
   "$defs": {
+    "examUpload": {
+      "type": "object",
+      "required": ["accept"],
+      "additionalProperties": false,
+      "properties": {
+        "accept": { "$ref": "#/properties/digital/properties/accept" },
+        "minDpi": { "$ref": "#/properties/digital/properties/officialMinDpi" }
+      }
+    },
     "positivePair": {
       "type": "array",
       "prefixItems": [
