@@ -17,7 +17,8 @@
     "expression": true,
     "background": true,
     "shadow": true,
-    "manual": ["crownLine", "glasses", "lenses", "takenWithin6Months"]
+    "borderless": true,
+    "manual": ["crownLine", "glasses", "lenses", "earsVisible", "noHat", "takenWithin6Months"]
   },
   "digital": {
     "px": [413, 531],
@@ -30,6 +31,7 @@
   },
   "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
   "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "useRules": { "basis": "topik", "banned": ["background", "brightness", "pad"] },
   "presentation": {
     "nextSteps": "examUpload",
     "sizeTableSource": "https://www.110.go.kr/data/counselView.do?num=A01_660243"
@@ -39,5 +41,5 @@
     "en": "TOPIK FAQ 'photo size': follows the Ministry of Justice foreigner registration photo rules (3.5x4.5 cm, face length 2.5-3.5 cm, front view on a white background, taken within 6 months), JPG/JPEG up to 200 KB, and the photo appears on the admission ticket and score report. The official sample is 413x531 px and the official requirements text says 413x532 px. Sajinpass outputs the sample size, 413x531 px"
   },
   "source": "https://www.topik.go.kr/TWGUID/TWGUID0070.do",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-02"
 }

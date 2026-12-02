@@ -19,7 +19,8 @@
     "shadow": true,
     "requireColour": true,
     "borderless": true,
-    "manual": ["crownLine", "glasses", "lenses", "noHat", "earsVisible", "takenWithin6Months"]
+    "manual": ["crownLine", "glasses", "lenses", "noHat", "earsVisible", "takenWithin6Months"],
+    "consularManual": ["crownLine", "noHat", "takenWithin6Months", "consularInstructions"]
   },
   "digital": {
     "px": [413, 531],
@@ -32,6 +33,7 @@
   },
   "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
   "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "useRules": { "basis": "residence", "banned": ["background", "brightness", "pad"] },
   "presentation": {
     "nextSteps": "residenceCardCopy",
     "headLengthText": "residenceCard",
@@ -42,5 +44,6 @@
     "en": "Korea Immigration Service ARC guide: passport-size photo (3.5x4.5 cm), face length 2.5-3.5 cm, plain or white background without a border, taken within 6 months, facing forward, no sunglasses or hat unless for medical reasons. The Immigration Service photo-size page (checked 2026-12-01) adds: mouth closed with a natural expression, glasses frames must not cover the pupils and no coloured lenses, both ears visible, no hat or muffler, no retouching, sharp focus and no shadow on the face. Korean embassies ask for the same 3.5x4.5 cm white-background colour photo for visa applications. No official pixel size, so the file is 413x531 px like the Korean passport file"
   },
   "source": "https://www.immigration.go.kr/bbs/moj/93/559234/artclView.do",
-  "checkedAt": "2026-12-01"
+  "sourceDigital": "https://www.immigration.go.kr/sites/immigration/file/photo-size.html",
+  "checkedAt": "2026-12-02"
 }
