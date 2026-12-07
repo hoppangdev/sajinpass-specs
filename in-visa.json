@@ -12,6 +12,7 @@
   "checks": {
     "faceCount": true,
     "headLength": true,
+    "headLengthChannels": ["regularVisaOnline"],
     "resolution": true,
     "sharpness": true,
     "tilt": true,
@@ -21,7 +22,7 @@
     "requireColour": true,
     "borderless": true,
     "manual": ["hairLine", "takenWithin6Months"],
-    "manualByChannel": { "online": ["noGlasses"], "print": ["eyesUncovered"] }
+    "manualByChannel": { "online": ["noGlasses", "fullHeadCentered"], "regularVisaOnline": ["fullHeadCentered"], "print": ["eyesUncovered"] }
   },
   "digital": {
     "px": [600, 600],
@@ -52,5 +53,5 @@
   },
   "source": "https://indianvisaonline.gov.in/evisa/tvoa.html",
   "sourceDigital": "https://indianvisaonline.gov.in/visa/instruction.html",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-02"
 }

@@ -216,6 +216,8 @@
             "enum": [
               "crownLine",
               "hairLine",
+              "fullHeadCentered",
+              "consularInstructions",
               "aloneInPhoto",
               "glasses",
               "noGlasses",
@@ -232,6 +234,15 @@
               "takenRecently"
             ]
           }
+        },
+        "consularManual": {
+          "$ref": "#/properties/checks/properties/manual"
+        },
+        "headLengthChannels": {
+          "type": "array",
+          "items": { "enum": ["online", "regularVisaOnline", "scan", "print"] },
+          "minItems": 1,
+          "uniqueItems": true
         },
         "manualByChannel": {
           "type": "object",
@@ -295,6 +306,15 @@
           "uniqueItems": true,
           "contains": {
             "const": "jpeg"
+          }
+        },
+        "examUploads": {
+          "type": "object",
+          "required": ["professional", "correction"],
+          "additionalProperties": false,
+          "properties": {
+            "professional": { "$ref": "#/$defs/examUpload" },
+            "correction": { "$ref": "#/$defs/examUpload" }
           }
         },
         "sRGB": { "type": "boolean" },
@@ -523,7 +543,9 @@
             "toeic",
             "canada",
             "australia",
-            "uk"
+            "uk",
+            "residence",
+            "topik"
           ]
         },
         "banned": {
@@ -685,6 +707,15 @@
     }
   },
   "$defs": {
+    "examUpload": {
+      "type": "object",
+      "required": ["accept"],
+      "additionalProperties": false,
+      "properties": {
+        "accept": { "$ref": "#/properties/digital/properties/accept" },
+        "minDpi": { "$ref": "#/properties/digital/properties/officialMinDpi" }
+      }
+    },
     "positivePair": {
       "type": "array",
       "prefixItems": [

@@ -26,7 +26,11 @@
     "wRange": [276, 2000],
     "hRange": [354, 2600],
     "format": "jpeg",
-    "accept": ["jpeg", "png"],
+    "accept": ["jpeg", "bmp", "png"],
+    "examUploads": {
+      "professional": { "accept": ["jpeg"], "minDpi": 200 },
+      "correction": { "accept": ["jpeg", "png"] }
+    },
     "maxKB": 500,
     "dpi": 300,
     "officialMinDpi": 200,
@@ -39,9 +43,9 @@
     "nextSteps": "examPrint"
   },
   "notes": {
-    "ko": "한국보건의료인국가시험원 자주 묻는 질문: 6개월 이내 촬영, 모자를 쓰지 않고 정면을 본 상반신 컬러 사진, 3.5×4.5cm, 가로 276px·세로 354px 이상, 해상도 200dpi 이상, JPG·PNG. 시험 날 감독관이 사진으로 본인 확인을 하고 합격 뒤 면허증에도 쓰임. 머리 길이·배경색·용량 기준은 원문에 없어 여권 비율(머리 32~36mm), 밝은 단색 배경, 413×531px(300dpi)·500KB 이하로 만듦(사진패스 권장)"
+    "ko": "국시원 공통 인터넷 접수는 3.5×4.5cm 컬러 사진, 276×354px·200dpi 이상, JPG·BMP·PNG. 의사·요양보호사 직종 안내는 컬러 JPG와 200dpi 이상을 요구하며 셀프·휴대전화 촬영을 인정하지 않음. 시험 후 사진 정정 FAQ는 276×354px 이상 JPG·PNG로 안내하고 최소 dpi를 명시하지 않음. 머리 길이·배경색·용량은 사진패스 권장값으로 413×531px(300dpi)·500KB 이하로 만듦"
   },
-  "source": "https://www.kuksiwon.or.kr/faq/brd/m_52/view.do?seq=60",
+  "source": "https://www.kuksiwon.or.kr/cnt/c_3011/view.do?seq=14",
   "sourceDigital": "https://www.kuksiwon.or.kr/faq/brd/m_52/view.do?seq=13",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-02"
 }

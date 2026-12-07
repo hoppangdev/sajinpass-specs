@@ -14,10 +14,10 @@
 | [`kr-driver-license.json`](kr-driver-license.json) | 운전면허증 온라인 갱신·재발급 (3.5×4.5cm, 머리 길이 3.2~3.6cm. 접수 파일은 JPG 500KB 이하, 413×531px 권장, 395~431×507~550px만 업로드) |
 | [`kr-resume-3x4.json`](kr-resume-3x4.json) | 반명함판 3×4cm (이력서). 공식 규정이 없는 관습 크기(`official: false`) |
 | [`kr-suneung.json`](kr-suneung.json) | 수능 응시원서 (여권용 규격 3.5×4.5cm, 머리 길이 3.2~3.6cm. 온라인 사전입력 JPG 500KB 이하·413×531px 권장) |
-| [`kr-toeic.json`](kr-toeic.json) | 토익 접수 (얼굴 길이 3.2~3.6cm·흰 배경, JPG 500KB 이하. 공개 안내에 사진 크기·픽셀 기준이 없어 여권 규격 3.5×4.5cm·413×531px로 만듦(`unofficial`), 사진패스 권장) |
+| [`kr-toeic.json`](kr-toeic.json) | 토익 접수 (YBM FAQ: 3×4cm·머리 길이 3.2~3.6cm·흰 배경, JPG 6MB 이하. 원문에 픽셀이 없어 300dpi 354×472px로 만듦(`digital.unofficial`), 사진패스 권장) |
 | [`kr-kuksiwon.json`](kr-kuksiwon.json) | 보건의료인 국가시험 응시원서 (국시원: 3.5×4.5cm, 276×354px 이상·200dpi 이상, JPG·PNG. 413×531px·500KB 이하로 만듦, 사진패스 권장) |
 | [`kr-history-exam.json`](kr-history-exam.json) | 한국사능력검정시험 (GIF·JPG, 권장 크기 120×160px, 약 3×4cm. 용량 기준이 없어 200KB 이하로 만듦) |
-| [`kr-korcham.json`](kr-korcham.json) | 대한상공회의소 자격시험 (컴활·워드 등: 올리면 400×500px로 바뀌어 4:5 비율로 맞춤, JPG·PNG·GIF. cm 크기 기준이 없어 35×43.75mm로 둠, 사진패스 권장) |
+| [`kr-korcham.json`](kr-korcham.json) | 대한상공회의소 자격시험 (컴활·워드 등: 올리면 400×500px로 바뀌어 4:5 비율로 맞춤, 회원사진 등록 창 기준 JPG·PNG 50KB 이하. cm 크기 기준이 없어 35×43.75mm로 둠, 사진패스 권장) |
 | [`kr-teps.json`](kr-teps.json) | TEPS (3×4cm, 126×165px, JPG 50KB 이하, 6개월 이내, 무배경) |
 | [`kr-topik.json`](kr-topik.json) | TOPIK (한국어능력시험) 3.5×4.5cm, 얼굴 길이 2.5~3.5cm, 흰 배경, JPG 200KB 이내 (법무부 외국인등록용 사진 규격 준용, TOPIK 자주 묻는 질문). 공식 픽셀 기준 없음, 413×531px로 만듦 |
 | [`kr-arc.json`](kr-arc.json) | 외국인등록증(ARC)·한국 비자 3.5×4.5cm, 얼굴 길이 2.5~3.5cm, 흰 배경 (출입국·외국인정책본부). 공식 픽셀 기준 없음, 413×531px로 만듦 |
