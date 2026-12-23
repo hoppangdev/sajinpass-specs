@@ -22,14 +22,14 @@
     "manual": ["crownLine", "glasses", "noHat", "takenWithin6Months"]
   },
   "digital": {
-    "px": [120, 160],
-    "wRange": [120, 120],
-    "hRange": [160, 160],
+    "px": [354, 472],
+    "wRange": [354, 354],
+    "hRange": [472, 472],
     "format": "jpeg",
-    "accept": ["jpeg", "gif"],
+    "accept": ["jpeg", "png"],
     "maxKB": 200,
     "recommendedMaxKB": 3000,
-    "dpi": 102,
+    "dpi": 300,
     "unofficial": ["range", "maxKB", "dpi"]
   },
   "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
@@ -38,8 +38,8 @@
     "nextSteps": "examUpload"
   },
   "notes": {
-    "ko": "가장 최근 응시요강(제81회 응시요강(수정) PDF '5. 수험표 사진 규정', 2026-11-28 시행, 2026-12-07 확인) 기준 6개월 이내에 촬영한 컬러 상반신 정면 사진을 올려 주세요. 모자와 배경이 없어야 하고 얼굴은 사진의 1/3 이상이어야 해요. 약 3×4cm, 가로 120px·세로 160px, JPG 또는 GIF, 3MB 이하 권장이에요. 사진패스는 200KB 이하(사진패스 권장) JPG로 만들어요. 머리 길이 28~32mm와 밝은 단색 배경은 사진패스가 정한 출력 기준이에요."
+    "ko": "새 홈페이지의 '응시절차안내 > 사진 등록'(2026-12-24 확인) 기준 6개월 이내에 촬영한 컬러 상반신 정면 사진을 가로 354px·세로 472px, JPG 또는 PNG로 올려 주세요. 모자와 배경이 없어야 하고 얼굴은 사진의 1/3 이상이어야 해요. 제82회 응시요강 PDF(2026-12-23 게시)의 '6. 수험표 사진 규정'에는 120×160px, JPG 또는 GIF, 3MB 이하 권장이 남아 있어요. 크기와 형식은 사진을 실제로 받는 접수 화면을 따르고, 용량은 응시요강의 권장을 지켜요. 사진패스는 200KB 이하(사진패스 권장) JPG로 만들어요. 머리 길이 28~32mm와 밝은 단색 배경은 사진패스가 정한 출력 기준이에요."
   },
-  "source": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202611230326194601",
-  "checkedAt": "2026-12-07"
+  "source": "https://www.historyexam.go.kr/web/info/guide/procedure/photo",
+  "checkedAt": "2026-12-24"
 }
