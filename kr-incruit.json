@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-incruit",
+  "name": "인크루트 이력서",
+  "unofficial": ["photoMm", "headMm", "background"],
+  "audience": "adult",
+  "photoMm": [30, 44],
+  "headMm": { "min": 30.8, "max": 35.2, "target": 33 },
+  "topMarginMm": 4.4,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": true, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses"]
+  },
+  "digital": {
+    "px": [150, 220],
+    "wRange": [150, 150],
+    "hRange": [220, 220],
+    "format": "jpeg",
+    "maxKB": 500,
+    "dpi": 127,
+    "unofficial": ["range", "maxKB", "dpi", "format"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "resumePrint"
+  },
+  "notes": {
+    "ko": "인크루트 사진 변환 도구는 인크루트 이력서 사진을 150×220px(권장 크기)로 적어요. 용량과 형식 기준은 적지 않아 JPG로 만들어요. 머리 길이(사진 높이의 약 75%), 밝은 단색 배경, 500KB 이하는 사진패스 권장값이에요."
+  },
+  "source": "https://lab.incruit.com/editor/photo/",
+  "checkedAt": "2026-12-25"
+}
