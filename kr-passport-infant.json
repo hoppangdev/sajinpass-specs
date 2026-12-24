@@ -19,7 +19,7 @@
     "shadow": true,
     "requireColour": true,
     "borderless": true,
-    "manual": ["crownLine", "aloneInPhoto", "noHat", "takenWithin6Months"]
+    "manual": ["crownLine", "aloneInPhoto", "noHat", "faceOutline", "takenWithin6Months"]
   },
   "digital": {
     "px": [413, 531],
@@ -44,5 +44,5 @@
   },
   "source": "https://www.passport.go.kr/home/kor/contents.do?menuPos=32",
   "sourceDigital": "https://www.passport.go.kr/home/kor/contents.do?menuPos=12",
-  "checkedAt": "2026-11-17"
+  "checkedAt": "2026-12-24"
 }
