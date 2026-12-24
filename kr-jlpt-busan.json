@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-jlpt-busan",
+  "name": "JLPT 부산 접수",
+  "unofficial": ["headMm", "background"],
+  "audience": "adult",
+  "photoMm": [30, 40],
+  "headMm": { "min": 28, "max": 32, "target": 30 },
+  "topMarginMm": 4,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses", "noHat", "takenWithin6Months"]
+  },
+  "digital": {
+    "px": [360, 480],
+    "wRange": [360, 360],
+    "hRange": [480, 480],
+    "format": "jpeg",
+    "accept": ["jpeg", "png", "gif"],
+    "maxKB": 200,
+    "minKB": 30,
+    "dpi": 305,
+    "unofficial": ["dpi"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "examUpload"
+  },
+  "notes": {
+    "ko": "JLPT 부산실시위원회 사진규정은 6개월 안에 찍은 3×4cm 증명사진을, 인터넷 접수 파일은 가로 360×세로 480px, 30~200KB의 jpg·gif·png·bmp로 적어요. 모자, 색안경, 배경이 있는 사진, 수정한 사진은 받지 않아요. 머리 길이와 밝은 단색 배경은 사진패스 권장값이에요."
+  },
+  "source": "https://www.bsjlpt.or.kr/web/examrule/exam_photo.html",
+  "checkedAt": "2026-12-25"
+}

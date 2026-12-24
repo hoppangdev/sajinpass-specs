@@ -18,6 +18,10 @@
 | [`kr-kuksiwon.json`](kr-kuksiwon.json) | 보건의료인 국가시험 응시원서 (국시원: 3.5×4.5cm, 276×354px 이상·200dpi 이상, JPG·PNG. 413×531px·500KB 이하로 만듦, 사진패스 권장) |
 | [`kr-civil-service.json`](kr-civil-service.json) | 국가공무원 채용시스템 응시원서 (JPG·PNG, 3.5×4.5cm·137×177px 기준, 350KB 미만. 머리 길이·배경은 사진패스 권장, 파일은 349KB 이하로 만듦) |
 | [`kr-qnet.json`](kr-qnet.json) | 국가기술자격 큐넷 (3.5×4.5cm, 300×400px 이상, JPG 200KB 이하. 413×531px로 만듦, 사진패스 권장) |
+| [`kr-court-exam.json`](kr-court-exam.json) | 대한민국 법원 시험정보 응시원서 (JPG, 3.5×4.5cm·140×180px 기준, 512kbytes 이하. 머리 길이·배경은 사진패스 권장, 파일은 500KB 이하로 만듦) |
+| [`kr-education-exam.json`](kr-education-exam.json) | 교육청 지방공무원 응시원서 (경기도교육청 2026년도 공고: 3.5×4.5cm, JPG 100Kb 이하, 100dpi, 3개월 이내. 공식 픽셀 기준이 없어 413×531px로 만듦, 사진패스 권장) |
+| [`kr-korea-univ.json`](kr-korea-univ.json) | 고려대(서울) 2027학년도 정시 원서 (24KB 이하, 3개월 이내. 크기·형식 기준이 없어 3×4cm·354×472px JPG로 만듦, 사진패스 권장) |
+| [`kr-jlpt-busan.json`](kr-jlpt-busan.json) | JLPT 부산실시위원회 인터넷 접수 (3×4cm, 360×480px, 30~200KB(`minKB`), 6개월 이내. 머리 길이·배경은 사진패스 권장) |
 | [`kr-history-exam.json`](kr-history-exam.json) | 한국사능력검정시험 (JPG·PNG, 354×472px, 3×4cm. 응시요강은 3MB 이하를 권장하고 사진패스는 200KB 이하로 만듦) |
 | [`kr-korcham.json`](kr-korcham.json) | 대한상공회의소 자격시험 (컴활·워드 등: 올리면 400×500px로 바뀌어 4:5 비율로 맞춤, 회원사진 등록 창 기준 JPG·PNG 50KB 이하. cm 크기 기준이 없어 35×43.75mm로 둠, 사진패스 권장) |
 | [`kr-teps.json`](kr-teps.json) | TEPS (3×4cm, 126×165px, JPG 50KB 이하, 6개월 이내, 무배경) |

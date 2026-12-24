@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-court-exam",
+  "name": "법원 시험 원서",
+  "unofficial": ["headMm", "background"],
+  "audience": "adult",
+  "photoMm": [35, 45],
+  "headMm": { "min": 32, "max": 36, "target": 34 },
+  "topMarginMm": 4.5,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses", "noHat"]
+  },
+  "digital": {
+    "px": [140, 180],
+    "wRange": [140, 140],
+    "hRange": [180, 180],
+    "format": "jpeg",
+    "maxKB": 500,
+    "officialMaxKB": 512,
+    "dpi": 102,
+    "unofficial": ["range", "maxKB", "dpi"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "examUpload"
+  },
+  "notes": {
+    "ko": "대한민국 법원 시험정보의 원서접수안내는 모자를 쓰지 않은 상반신 JPG, 3.5×4.5cm(140×180px) 기준, 512kbytes 이하로 적고, 배경이 있는 사진과 3×4cm 같은 다른 규격은 쓸 수 없다고 해요. 머리 길이와 밝은 단색 배경은 사진패스 권장값이고, 용량은 500KB 이하로 만들어요."
+  },
+  "source": "https://exam.scourt.go.kr/wex/application/application_info.jsp",
+  "checkedAt": "2026-12-25"
+}

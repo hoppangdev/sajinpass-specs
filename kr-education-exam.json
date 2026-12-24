@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-education-exam",
+  "name": "교육청 지방공무원 원서",
+  "unofficial": ["headMm", "background"],
+  "audience": "adult",
+  "photoMm": [35, 45],
+  "headMm": { "min": 32, "max": 36, "target": 34 },
+  "topMarginMm": 4.5,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "requireColour": true,
+    "manual": ["crownLine", "glasses", "noHat", "takenRecently"]
+  },
+  "digital": {
+    "px": [413, 531],
+    "wRange": [413, 413],
+    "hRange": [531, 531],
+    "format": "jpeg",
+    "maxKB": 100,
+    "dpi": 300,
+    "unofficial": ["px", "range", "dpi"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "examUpload"
+  },
+  "notes": {
+    "ko": "경기도교육청 2026년도 제2회 지방공무원 시행계획 공고는 접수일로부터 3개월 안에 찍은 3.5×4.5cm 컬러 증명사진, 100Kb 이하 JPG, 해상도 100dpi로 적고 배경이 있는 사진은 받지 않아요. 픽셀은 공고에 없어요. 413×531px(300dpi)와 머리 길이, 밝은 단색 배경은 사진패스 권장값이에요."
+  },
+  "source": "https://www.goe.go.kr/resource/goe/na/bbs_2584/2026/03/cf03f1b1-5d66-4b00-8a9f-12a08aa9561c.pdf",
+  "checkedAt": "2026-12-25"
+}
