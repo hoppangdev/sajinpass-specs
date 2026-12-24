@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-korea-univ",
+  "name": "고려대(서울) 정시 원서",
+  "unofficial": ["photoMm", "headMm", "background"],
+  "audience": "adult",
+  "photoMm": [30, 40],
+  "headMm": { "min": 28, "max": 32, "target": 30 },
+  "topMarginMm": 4,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses", "takenRecently"]
+  },
+  "digital": {
+    "px": [354, 472],
+    "wRange": [354, 354],
+    "hRange": [472, 472],
+    "format": "jpeg",
+    "maxKB": 24,
+    "dpi": 300,
+    "unofficial": ["px", "range", "dpi", "format"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "examUpload"
+  },
+  "notes": {
+    "ko": "고려대 서울캠퍼스 2027학년도 정시모집요강은 최근 3개월 안에 찍은 24KB 이하 증명사진을 요구하고, 크기·형식·배경은 적지 않아요. 3×4cm와 354×472px(300dpi) JPG, 머리 길이와 밝은 단색 배경은 사진패스 권장값이에요."
+  },
+  "source": "https://oku.korea.ac.kr/attach/202609/1790733929908_0.pdf",
+  "checkedAt": "2026-12-25"
+}
