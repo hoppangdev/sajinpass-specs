@@ -41,7 +41,7 @@
 | `name` | 화면에 보이는 규격 이름 |
 | `official` | 선택. `false`면 발급 기관 규정이 없고 흔히 쓰는 크기를 담은 관습 규격이며 `source`를 생략할 수 있습니다. 없으면 공식 규격 |
 | `unofficial` | 선택. 공식 원문에 없어 사진패스가 정한 값: `photoMm` 사진 크기, `headMm` 머리 길이, `background` 배경색. 화면에는 '사진패스 권장'으로 적습니다 |
-| `audience` | `adult` 또는 `infant`. 영유아는 입 벌림 점검을 건너뜁니다 |
+| `audience` | `adult` 또는 `infant`. 영유아는 입을 크게 벌렸을 때만 알립니다 |
 | `photoMm` | 사진 크기 `[가로, 세로]` mm |
 | `headMm` | 턱 끝에서 머리 꼭대기까지 길이(mm). `min`·`max`는 규정 범위, `target`은 자르기 목표 |
 | `headTop` | 선택. 머리 꼭대기를 어디로 보는지. `crown`(기본)은 머리카락을 뺀 정수리, `hair`는 머리카락 끝 |
