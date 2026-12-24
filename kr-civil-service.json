@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-civil-service",
+  "name": "국가공무원 채용시스템",
+  "unofficial": ["headMm", "background"],
+  "audience": "adult",
+  "photoMm": [35, 45],
+  "headMm": { "min": 32, "max": 36, "target": 34 },
+  "topMarginMm": 4.5,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "requireColour": true,
+    "manual": ["crownLine", "glasses", "noHat", "takenWithin6Months"]
+  },
+  "digital": {
+    "px": [137, 177],
+    "wRange": [137, 137],
+    "hRange": [177, 177],
+    "format": "jpeg",
+    "accept": ["jpeg", "png"],
+    "maxKB": 349,
+    "officialMaxKB": 350,
+    "officialMaxExclusive": true,
+    "dpi": 100,
+    "unofficial": ["range", "maxKB", "dpi"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "examUpload"
+  },
+  "notes": {
+    "ko": "국가공무원 채용시스템 응시원서 제출 안내는 JPG·PNG, 3.5×4.5cm(137×177px) 기준, 350KB 미만(중증장애인 선발시험 제외)으로 적어요. 채용시스템 FAQ는 단색 배경에서 이마와 귀를 가리지 않고 6개월 안에 찍은 사진을 권장하고, 상반신이 커서 얼굴이 작은 사진과 한쪽만 줄인 사진은 쓸 수 없다고 해요. 머리 길이와 밝은 단색 배경은 사진패스가 정한 출력 기준이고, 용량은 350KB 미만이 되게 349KB 이하로 만들어요."
+  },
+  "source": "https://gongmuwon.gosi.kr/oprut/AppApAplfSbmsnAplfRcptGd.do",
+  "checkedAt": "2026-12-24"
+}
