@@ -36,6 +36,7 @@
   },
   "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 2, "rows": 1, "cutLines": true },
   "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "useRules": { "basis": "unitedStates", "banned": [] },
   "presentation": {
     "nextSteps": "travelAuthorization"
   },
