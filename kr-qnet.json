@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-qnet",
+  "name": "국가기술자격 (큐넷)",
+  "unofficial": ["headMm", "background"],
+  "audience": "adult",
+  "photoMm": [35, 45],
+  "headMm": { "min": 32, "max": 36, "target": 34 },
+  "topMarginMm": 4.5,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "requireColour": true,
+    "manual": ["crownLine", "glasses", "noHat", "takenWithin6Months"]
+  },
+  "digital": {
+    "px": [413, 531],
+    "wRange": [300, 2000],
+    "hRange": [400, 2600],
+    "format": "jpeg",
+    "maxKB": 200,
+    "dpi": 300,
+    "officialMinPx": [300, 400],
+    "unofficial": ["px", "range", "dpi"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "nextSteps": "examUpload"
+  },
+  "notes": {
+    "ko": "큐넷 원서접수 유의사항은 6개월 안에 찍은 3.5×4.5cm 컬러 상반신 정면 사진을, 사진등록 FAQ는 300×400px 이상 JPG를, 큐넷 길라잡이는 200KB 이하를 적어요. 머리 길이와 밝은 단색 배경, 413×531px(300dpi)은 사진패스 권장값이에요."
+  },
+  "source": "https://www.q-net.or.kr/cst002.do?id=cst00202&gSite=Q&gId=&artlSeq=1000033",
+  "sourceDigital": "https://www.q-net.or.kr/qnet/html/guideQnet/guide_02.html",
+  "checkedAt": "2026-12-24"
+}

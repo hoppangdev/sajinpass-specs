@@ -16,6 +16,8 @@
 | [`kr-suneung.json`](kr-suneung.json) | 수능 응시원서 (여권용 규격 3.5×4.5cm, 머리 길이 3.2~3.6cm. 온라인 사전입력 JPG 500KB 이하·413×531px 권장) |
 | [`kr-toeic.json`](kr-toeic.json) | 토익 접수 (YBM FAQ: 3×4cm·머리 길이 3.2~3.6cm·흰 배경, JPG 6MB 이하. 접수 화면 사진 등록 창의 가이드·얼굴 폭 검사(사진 폭의 52~72%)에 맞춰 머리 길이 25~36mm·목표 28mm로 만듦(`sourceDigital`). 원문에 픽셀이 없어 300dpi 354×472px로 만듦(`digital.unofficial`), 사진패스 권장) |
 | [`kr-kuksiwon.json`](kr-kuksiwon.json) | 보건의료인 국가시험 응시원서 (국시원: 3.5×4.5cm, 276×354px 이상·200dpi 이상, JPG·PNG. 413×531px·500KB 이하로 만듦, 사진패스 권장) |
+| [`kr-civil-service.json`](kr-civil-service.json) | 국가공무원 채용시스템 응시원서 (JPG·PNG, 3.5×4.5cm·137×177px 기준, 350KB 미만. 머리 길이·배경은 사진패스 권장, 파일은 349KB 이하로 만듦) |
+| [`kr-qnet.json`](kr-qnet.json) | 국가기술자격 큐넷 (3.5×4.5cm, 300×400px 이상, JPG 200KB 이하. 413×531px로 만듦, 사진패스 권장) |
 | [`kr-history-exam.json`](kr-history-exam.json) | 한국사능력검정시험 (JPG·PNG, 354×472px, 3×4cm. 응시요강은 3MB 이하를 권장하고 사진패스는 200KB 이하로 만듦) |
 | [`kr-korcham.json`](kr-korcham.json) | 대한상공회의소 자격시험 (컴활·워드 등: 올리면 400×500px로 바뀌어 4:5 비율로 맞춤, 회원사진 등록 창 기준 JPG·PNG 50KB 이하. cm 크기 기준이 없어 35×43.75mm로 둠, 사진패스 권장) |
 | [`kr-teps.json`](kr-teps.json) | TEPS (3×4cm, 126×165px, JPG 50KB 이하, 6개월 이내, 무배경) |
