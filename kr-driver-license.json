@@ -35,6 +35,7 @@
     "banned": ["background", "brightness", "pad"]
   },
   "presentation": {
+    "paperCopy": "driver",
     "nextSteps": "licenseRenewal"
   },
   "notes": {
