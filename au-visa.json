@@ -38,6 +38,7 @@
     "banned": ["background", "brightness", "pad"]
   },
   "presentation": {
+    "paperCopy": "australia",
     "nextSteps": "workingHoliday",
     "childNotes": "au"
   },

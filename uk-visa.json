@@ -39,6 +39,7 @@
     "banned": ["background", "brightness", "pad"]
   },
   "presentation": {
+    "paperCopy": "uk",
     "nextSteps": "travelAuthorization",
     "childNotes": "uk"
   },
