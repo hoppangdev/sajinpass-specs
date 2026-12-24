@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-hsk",
+  "name": "HSK시험센터 온라인 접수",
+  "unofficial": ["headMm", "background"],
+  "audience": "adult",
+  "photoMm": [30, 40],
+  "headMm": { "min": 28, "max": 32, "target": 30 },
+  "topMarginMm": 4,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": true, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses", "takenWithin6Months"]
+  },
+  "digital": {
+    "px": [177, 236],
+    "wRange": [177, 177],
+    "hRange": [236, 236],
+    "format": "jpeg",
+    "maxKB": 1024,
+    "minKB": 50,
+    "dpi": 150,
+    "unofficial": ["dpi"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "examUpload"
+  },
+  "notes": {
+    "ko": "HSK시험센터 방문 접수 안내는 6개월 안에 찍은 30×40mm 사진을, 온라인 접수 화면은 177×236px, JPG·JPEG, 50~1024KB로 적어요(2026-12-02 확인). 2026-12-25에는 온라인 접수 화면이 열리지 않아 다시 확인하지 못했어요. 머리 길이와 밝은 단색 배경은 사진패스 권장값이에요."
+  },
+  "source": "https://www.hsk-korea.co.kr/location/method.aspx",
+  "sourceDigital": "https://www.hsk-korea.co.kr/about/application.aspx?hdnExamSeq=392&hdnExamType=HSK_IBT",
+  "checkedAt": "2026-12-02"
+}
