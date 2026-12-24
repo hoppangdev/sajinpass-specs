@@ -22,6 +22,7 @@
 | [`kr-education-exam.json`](kr-education-exam.json) | 교육청 지방공무원 응시원서 (경기도교육청 2026년도 공고: 3.5×4.5cm, JPG 100Kb 이하, 100dpi, 3개월 이내. 공식 픽셀 기준이 없어 413×531px로 만듦, 사진패스 권장) |
 | [`kr-korea-univ.json`](kr-korea-univ.json) | 고려대(서울) 2027학년도 정시 원서 (24KB 이하, 3개월 이내. 크기·형식 기준이 없어 3×4cm·354×472px JPG로 만듦, 사진패스 권장) |
 | [`kr-jlpt-busan.json`](kr-jlpt-busan.json) | JLPT 부산실시위원회 인터넷 접수 (3×4cm, 360×480px, 30~200KB(`minKB`), 6개월 이내. 머리 길이·배경은 사진패스 권장) |
+| [`kr-hsk.json`](kr-hsk.json) | HSK시험센터 온라인 접수 (3×4cm, 177×236px, JPG 50~1024KB(`minKB`), 6개월 이내. 온라인 접수 화면은 2026-12-02 확인. 머리 길이·배경은 사진패스 권장) |
 | [`kr-saramin.json`](kr-saramin.json) | 사람인 이력서 사진 (100×140px 권장, JPG·GIF 10MB 이하. 머리 길이·배경은 사진패스 권장, 파일은 500KB 이하 JPG로 만듦) |
 | [`kr-jobkorea.json`](kr-jobkorea.json) | 잡코리아 이력서 사진 (150×210px를 넘으면 등록되지 않음, JPG·PNG·GIF 5MB 이하. 머리 길이·배경은 사진패스 권장, 상한 크기로 만듦) |
 | [`kr-incruit.json`](kr-incruit.json) | 인크루트 이력서 사진 (150×220px 권장. 용량·형식 기준이 없어 500KB 이하 JPG로 만듦, 사진패스 권장) |
