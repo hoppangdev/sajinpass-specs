@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-jobkorea",
+  "name": "잡코리아 이력서",
+  "unofficial": ["photoMm", "headMm", "background"],
+  "audience": "adult",
+  "photoMm": [30, 42],
+  "headMm": { "min": 29.4, "max": 33.6, "target": 31.5 },
+  "topMarginMm": 4.2,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": true, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses"]
+  },
+  "digital": {
+    "px": [150, 210],
+    "wRange": [150, 150],
+    "hRange": [210, 210],
+    "format": "jpeg",
+    "accept": ["jpeg", "png", "gif"],
+    "maxKB": 500,
+    "officialMaxKB": 5000,
+    "dpi": 127,
+    "unofficial": ["range", "maxKB", "dpi"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "resumePrint"
+  },
+  "notes": {
+    "ko": "잡코리아 자주 묻는 질문은 150px*210px를 넘거나 5MB를 넘는 사진은 등록되지 않는다고 하고, gif·jpg·jpeg·png를 받아요. 사진 크기 조정 도구는 103×132픽셀로 설정하라고 해요. 두 값의 비율이 달라 더 선명한 상한 150×210픽셀로 만들어요. 머리 길이(사진 높이의 약 75%), 밝은 단색 배경, 500KB 이하는 사진패스 권장값이에요."
+  },
+  "source": "https://www.jobkorea.co.kr/help/faq/user?tab=2",
+  "sourceDigital": "https://www.jobkorea.co.kr/service/user/tool/photo",
+  "checkedAt": "2026-12-25"
+}

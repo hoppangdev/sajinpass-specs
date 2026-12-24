@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-career",
+  "name": "커리어 이력서",
+  "unofficial": ["photoMm", "headMm", "background"],
+  "audience": "adult",
+  "photoMm": [30, 40],
+  "headMm": { "min": 28, "max": 32, "target": 30 },
+  "topMarginMm": 4,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": true, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses"]
+  },
+  "digital": {
+    "px": [300, 400],
+    "wRange": [300, 300],
+    "hRange": [400, 400],
+    "format": "jpeg",
+    "accept": ["jpeg", "gif"],
+    "maxKB": 500,
+    "officialMaxKB": 10000,
+    "dpi": 254,
+    "unofficial": ["range", "maxKB", "dpi"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "resumePrint"
+  },
+  "notes": {
+    "ko": "커리어 사진크기 조정 도구는 커리어 이력서 사진 크기를 300px*400px로 적어요(이 도구에는 1MB 이내 파일을 넣어요). 고객센터의 이력서에 사진 등록하기는 gif·jpeg·jpg, 10MB 이하만 등록할 수 있다고 해요. 머리 길이(사진 높이의 약 75%), 밝은 단색 배경, 500KB 이하는 사진패스 권장값이에요."
+  },
+  "source": "https://www.career.co.kr/tools/Calc_Photo.asp",
+  "sourceDigital": "https://www.career.co.kr/help/Faq_List.asp?mem_type=0&category=02",
+  "checkedAt": "2026-12-25"
+}
