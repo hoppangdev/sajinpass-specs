@@ -224,6 +224,7 @@
               "lenses",
               "takenWithin6Months",
               "noHat",
+              "scannedPrint",
               "faceOutline",
               "eyebrows",
               "eyesUncovered",
@@ -546,6 +547,7 @@
             "uk",
             "residence",
             "topik",
+            "hskOffice",
             "unitedStates",
             "india"
           ]
