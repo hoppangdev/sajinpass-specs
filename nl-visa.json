@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "nl-visa",
+  "name": "네덜란드 비자 (MVV)",
+  "audience": "adult",
+  "photoMm": [35, 45],
+  "headMm": { "min": 26, "max": 30, "target": 28 },
+  "childToleratedHeadMm": [19, 30],
+  "topMarginMm": 8.5,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "requireColour": true,
+    "manual": ["crownLine", "glasses", "lenses", "noHat", "eyesUncovered", "takenWithin6Months"]
+  },
+  "digital": {
+    "px": [827, 1063],
+    "wRange": [551, 2400],
+    "hRange": [709, 3100],
+    "format": "jpeg",
+    "maxKB": 1000,
+    "dpi": 600,
+    "unofficial": ["px", "range", "maxKB", "dpi", "format"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [3600, 2400], "cols": 4, "rows": 2, "cutLines": true, "dpi": 600 },
+  "allowChildFrontalException": true,
+  "useRules": {
+    "basis": "netherlands",
+    "banned": ["background", "brightness", "pad"]
+  },
+  "presentation": {
+    "paperCopy": "netherlands",
+    "nextSteps": "schengenTravel",
+    "childNotes": "nl",
+    "diagram": "none"
+  },
+  "notes": {
+    "ko": "네덜란드 정부(NetherlandsWorldwide, 사진 지침 2020): 가로 35mm×세로 45mm, 턱에서 정수리까지 만 11세 이상 26~30mm·만 10세 이하 19~30mm, 얼굴 폭(귀 제외) 16~20mm, 6개월 이내 컬러 사진, 흰색·밝은 회색·밝은 파란색의 고른 단색 배경, 프로그램으로 고치지 않은 사진, 다시 찍거나 복사한 사진 불가, 매끄러운 인화지에 400dpi 이상. 6세 미만은 눈높이·고개 기울기·어깨와 무표정·정면 시선·다문 입에 예외가 있지만 눈을 감은 사진은 안 됨. 머리 위 여백은 숫자가 없고 머리가 가운데라고만 적혀 있어 위아래를 똑같이 8.5mm로 둠. 종이 사진을 내는 규격이라 픽셀·용량 기준은 없어 600dpi로 바꾼 827×1063px, 1MB 이하로 만듦(사진패스 권장). 보정하지 않은 사진만 받아 기울기 자동 보정 없음. 장기 체류(MVV) 비자 스티커를 서울 대사관에서 받을 때 쓰는 기준",
+    "en": "Dutch government photo requirements (NetherlandsWorldwide, Photo specification guidelines 2020): 35 mm wide by 45 mm high, chin to crown 26-30 mm from age 11 and 19-30 mm up to age 10, face width 16-20 mm excluding ears, colour, within 6 months, plain white, light grey or light blue background, unaltered by computer software, not a reproduction, printed on smooth photo paper at 400 dpi or more. Children under 6 are exempt from level eyes, untilted head, straight shoulders, neutral expression, looking at the camera and closed mouth, but closed eyes are not allowed. The head must be centred, with no margin given, so we leave 8.5 mm above and below. No pixel or file size rule: 827x1063 px (600 dpi) under 1 MB is our choice. No automatic straightening. Used for the MVV visa sticker at the embassy in Seoul"
+  },
+  "source": "https://www.netherlandsworldwide.nl/passport-id-card/photo-requirements",
+  "checkedAt": "2026-12-26"
+}
