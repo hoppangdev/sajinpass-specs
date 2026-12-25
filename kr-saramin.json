@@ -25,6 +25,7 @@
     "wRange": [100, 100],
     "hRange": [140, 140],
     "format": "jpeg",
+    "accept": ["jpeg", "gif"],
     "maxKB": 500,
     "officialMaxKB": 10000,
     "dpi": 85,
