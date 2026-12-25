@@ -224,6 +224,7 @@
               "lenses",
               "takenWithin6Months",
               "noHat",
+              "scannedPrint",
               "faceOutline",
               "eyebrows",
               "eyesUncovered",
