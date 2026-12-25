@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kr-hsk-office",
+  "name": "HSK한국사무국 인터넷 접수",
+  "unofficial": ["headMm", "background"],
+  "audience": "adult",
+  "photoMm": [30, 40],
+  "headMm": { "min": 28, "max": 32, "target": 30 },
+  "topMarginMm": 4,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": true, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses", "noHat"]
+  },
+  "digital": {
+    "frameMm": [30.66667, 40],
+    "px": [115, 150],
+    "wRange": [115, 115],
+    "hRange": [150, 150],
+    "format": "jpeg",
+    "maxKB": 500,
+    "minKB": 50,
+    "dpi": 95,
+    "unofficial": ["dpi"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "useRules": { "basis": "hskOffice", "banned": ["background"] },
+  "presentation": {
+    "diagram": "none",
+    "nextSteps": "examUpload"
+  },
+  "notes": {
+    "ko": "HSK한국사무국 자주 묻는 질문은 3×4cm 반명함판을 스캔한 115×150px, 50KB 이상 500KB 이하의 jpg·jpeg 파일만 받는다고 적어요. 디지털카메라로 찍은 셀카, 배경이 있는 사진에서 얼굴만 오려 낸 사진, 옆모습, 모자를 쓴 사진은 쓸 수 없어요. 촬영 기간은 적혀 있지 않아요. 3×4cm와 115×150px은 비율이 조금 달라 인화는 파일의 양옆을 조금 잘라 30×40mm로 배치해요. 머리 길이와 밝은 단색 배경은 사진패스 권장값이에요."
+  },
+  "source": "https://www.hsk.or.kr/?c1=600&c2=007&c3=001&lang=kor&p=2&selType=&t=7&testcode=common&txtKeyword=",
+  "checkedAt": "2026-12-25"
+}
