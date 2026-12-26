@@ -34,7 +34,8 @@
 | [`kr-topik.json`](kr-topik.json) | TOPIK (한국어능력시험) 3.5×4.5cm, 얼굴 길이 2.5~3.5cm, 흰 배경, JPG 200KB 이내 (법무부 외국인등록용 사진 규격 준용, TOPIK 자주 묻는 질문). 공식 픽셀 기준 없음, 413×531px로 만듦 |
 | [`kr-arc.json`](kr-arc.json) | 외국인등록증(ARC)·한국 비자 3.5×4.5cm, 얼굴 길이 2.5~3.5cm, 흰 배경 (출입국·외국인정책본부). 공식 픽셀 기준 없음, 413×531px로 만듦 |
 | [`kr-keta.json`](kr-keta.json) | K-ETA (전자여행허가) 컬러 JPG 20MB 이하, 얼굴 전체 정면이 이미지의 75%, 모자·스카프·선글라스 없이 (K-ETA 자주 묻는 질문). 크기·픽셀·배경 기준이 없어 3.5×4.5cm 비율·머리 34mm·밝은 단색·413×531px·500KB 이하로 만듦(`unofficial`) |
-| [`eu-schengen.json`](eu-schengen.json) | 유럽 쉥겐 비자 (독일·프랑스 등) 3.5×4.5cm, 얼굴 32~36mm, 밝은 단색 배경. 독일 안내의 인화 600dpi 이상에 맞춰 인화지·파일 모두 600dpi(827×1063px, `print.dpi`). 공식 픽셀·용량 기준은 없음 |
+| [`eu-schengen.json`](eu-schengen.json) | 유럽 쉥겐 비자 (독일 등) 3.5×4.5cm, 얼굴 32~36mm, 밝은 단색 배경. 독일 안내의 인화 600dpi 이상에 맞춰 인화지·파일 모두 600dpi(827×1063px, `print.dpi`). 공식 픽셀·용량 기준은 없음 |
+| [`fr-visa.json`](fr-visa.json) | 프랑스 비자 3.5×4.5cm, 얼굴 32~36mm, 밝은 단색 배경, 3개월 이내. 흰 배경을 금지하는 안내(주한프랑스대사관 여권 사진)와 흰 배경을 적은 안내(재외동포청 워킹홀리데이)가 달라 흰 벽은 확인 필요로 알리고 밝은 회색을 권함(`background.avoidWhite`). 인화지·파일 600dpi(827×1063px, 사진패스 권장) |
 | [`it-visa.json`](it-visa.json) | 이탈리아 비자 3.5×4cm, 흰 배경, 6개월 이내 (주한이탈리아대사관 비자 서류 목록). 얼굴 길이의 mm 값이 없어 ICAO 사진 지침의 70~80%를 세로 40mm에 옮긴 28~32mm(`unofficial`). 인화지·파일 600dpi(827×945px, 사진패스 권장) |
 | [`nl-visa.json`](nl-visa.json) | 네덜란드 비자(MVV) 3.5×4.5cm, 얼굴 26~30mm(만 10세 이하 19~30mm), 얼굴 폭 16~20mm(`faceWidthMm`), 흰색·밝은 회색·밝은 파란색 배경, 프로그램으로 고친 사진 불가, 인화 400dpi 이상 (네덜란드 정부 사진 기준). 머리가 가운데 오게 위아래 8.5mm, 인화지·파일 600dpi(827×1063px, 사진패스 권장), 기울기 자동 보정 없음 |
 | [`vn-evisa.json`](vn-evisa.json) | 베트남 전자비자 4×6cm, JPG 2MB 미만, 흰 배경, 안경 금지. 머리 길이·픽셀 기준이 없어 머리를 사진 높이의 약 3분의 2(`unofficial`)로, 파일은 472×709px·1MB 이하로 만듦 |
@@ -62,7 +63,7 @@
 | `topMarginMm` | 머리 꼭대기(`headTop`)에서 사진 위 가장자리까지(mm). 규정에 수치가 없어 예시 사진을 재서 정한 값 |
 | `background` | 배경 종류와 점검 임계값(`minLuma` 밝기 평균 하한, `maxStd` 표준편차 상한, 0~255) |
 | `expression` | 입 벌림·미소 허용 여부, 눈을 떠야 하는지 |
-| `checks` | 켜고 끄는 자동 점검과 사용자가 직접 확인할 항목(`manual`: `crownLine` 정수리 선, `hairLine` 머리카락 끝 선, `aloneInPhoto` 보호자·사물이 안 보이는지, `glasses` 안경 반사, `noGlasses` 안경을 벗었는지, `lenses` 컬러렌즈·색안경, `takenWithin6Months` 6개월 이내) |
+| `checks` | 켜고 끄는 자동 점검과 사용자가 직접 확인할 항목(`manual`: `crownLine` 정수리 선, `hairLine` 머리카락 끝 선, `aloneInPhoto` 보호자·사물이 안 보이는지, `glasses` 안경 반사, `noGlasses` 안경을 벗었는지, `lenses` 컬러렌즈·색안경, `takenWithin6Months` 6개월 이내, `takenWithin3Months` 3개월 이내) |
 | `digital` | 온라인 제출 파일 규격: 크기(px)와 허용 범위, 형식, 최대 용량(KB), 해상도(dpi). `unofficial`에 든 값(`px` 만드는 크기, `range` 허용 범위, `maxKB` 용량 상한, `dpi`)은 공식 원문에 없어 사진패스가 정한 권장값이라, 파일 검사기는 허용 범위·용량 상한을 벗어나도 실패 대신 주의로 봅니다. 그래도 원문에 있는 최소 픽셀(`officialMinPx`)보다 작거나 더 넉넉한 원문 용량 상한(`officialMaxKB`)보다 크면 실패입니다. 선택 `accept`는 제출처가 받는 형식(`jpeg`·`png`·`gif`, 없으면 `format`만). 사진패스가 만드는 파일은 늘 `format`입니다. 선택 `minKB`는 제출처가 정한 최소 용량(KB), 선택 `frameMm`은 파일 비율이 종이 사진과 다를 때 파일이 담는 범위 `[가로, 세로]` mm(높이는 `photoMm`과 같고 가로는 같거나 넓음. 인화는 가운데를 `photoMm` 비율로 잘라 씀) |
 | `print` | 인화 배치: 인화지 크기(inch, px), 행·열 수, 자르는 선 여부, 선택 `dpi`(없으면 300. 원문이 더 높은 인화 해상도를 요구할 때) |
 | `allowedFixes` | 자동으로 고쳐도 되는 것(선택). `rotate.maxDeg`: 눈 높이 기울기가 이 각도 이하이면 바로 세워 자릅니다. 배경·밝기·피부는 규격과 상관없이 자동으로 고치지 않습니다(배경 단색·밝기는 사용자가 켤 때만 도구가 합니다) |
