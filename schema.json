@@ -101,7 +101,7 @@
       "minimum": 0
     },
     "faceWidthMm": {
-      "description": "종이 사진의 얼굴 폭(양 볼 바깥선 사이, mm). 원문에 있는 규격만 둔다. 자를 때 이 안에 들게 머리 길이를 고르고 얼굴 배치 점검이 본다.",
+      "description": "종이 사진의 얼굴 폭(양 볼 바깥선 사이, mm). 귀는 뺀다. 원문에 있는 규격만 둔다. digital.layout이 있으면 자를 때 이 안에 들게 머리 길이를 고르고, 없으면 얼굴 폭 점검이 본다.",
       "$ref": "#/$defs/positivePair"
     },
     "background": {

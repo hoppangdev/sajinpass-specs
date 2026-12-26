@@ -7,6 +7,7 @@
   "headMm": { "min": 26, "max": 30, "target": 28 },
   "childToleratedHeadMm": [19, 30],
   "topMarginMm": 8.5,
+  "faceWidthMm": [16, 20],
   "background": { "kind": "light", "minLuma": 170, "maxStd": 25 },
   "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
   "checks": {
