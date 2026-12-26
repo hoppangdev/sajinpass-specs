@@ -35,7 +35,7 @@
   "allowChildFrontalException": true,
   "useRules": {
     "basis": "netherlands",
-    "banned": ["background", "brightness", "pad"]
+    "banned": ["background", "brightness", "enhance", "pad"]
   },
   "presentation": {
     "paperCopy": "netherlands",
