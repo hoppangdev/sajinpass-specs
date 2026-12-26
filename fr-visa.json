@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-visa",
+  "name": "프랑스 비자",
+  "audience": "adult",
+  "photoMm": [35, 45],
+  "headMm": { "min": 32, "max": 36, "target": 34 },
+  "topMarginMm": 4.5,
+  "background": { "kind": "light", "minLuma": 170, "maxStd": 25, "avoidWhite": true },
+  "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses", "lenses", "noHat", "eyesUncovered", "takenWithin3Months"]
+  },
+  "digital": {
+    "px": [827, 1063],
+    "wRange": [827, 2400],
+    "hRange": [1063, 3100],
+    "format": "jpeg",
+    "maxKB": 1000,
+    "dpi": 600,
+    "unofficial": ["px", "range", "maxKB", "dpi", "format"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [3600, 2400], "cols": 4, "rows": 2, "cutLines": true, "dpi": 600 },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "nextSteps": "schengenTravel",
+    "diagram": "none"
+  },
+  "notes": {
+    "ko": "프랑스 비자(France-Visas) 사진 기준 원문은 접속이 막혀 직접 읽지 못함. 주한프랑스대사관의 프랑스 여권 사진 안내(2026-12-15 갱신)와 한국어 안내 PDF: 가로 35mm×세로 45mm, 턱에서 정수리(머리카락 제외)까지 32~36mm, 밝은 단색(하늘색이나 회색) 배경, 흰 배경 금지, 모자 금지, 가능하면 안경을 벗음. 비자가 아니라 프랑스 여권 사진 기준임. 재외동포청의 프랑스 워킹홀리데이 안내: 35×45mm, 얼굴 32~36mm, 흰색 배경, 3개월 이내. 크기와 얼굴 길이는 두 안내가 같고 배경만 달라, 흰 벽은 확인 필요로 알리고 배경을 바꿀 때는 밝은 회색을 씀(사진패스 권장). 촬영일은 더 짧은 3개월로 물음. 픽셀·용량·인화 해상도 기준은 없어 독일 기준과 같은 600dpi로 만듦(827×1063px, 1MB 이하, 사진패스 권장)",
+    "en": "The France-Visas photo rules could not be opened. The Embassy of France in Seoul, for French passports (page updated 2026-12-15, plus its Korean PDF): 35x45 mm, chin to crown 32-36 mm excluding hair, plain light background (light blue or grey), white forbidden, no hat, glasses off if possible. That page covers French passports, not visas. The Korean government's working holiday page for France: 35x45 mm, face 32-36 mm, white background, taken within 3 months. Size and face length agree and only the background differs, so a white wall is flagged for review and a replaced background is light grey (our choice). We ask for the shorter 3 months. No pixel, file size or print resolution rule: 827x1063 px (600 dpi) under 1 MB is our choice"
+  },
+  "source": "https://kr.diplomatie.gouv.fr/fr/identite/passeport-0",
+  "checkedAt": "2026-12-26"
+}
