@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "it-visa",
+  "name": "이탈리아 비자",
+  "unofficial": ["headMm"],
+  "audience": "adult",
+  "photoMm": [35, 40],
+  "headMm": { "min": 28, "max": 32, "target": 30 },
+  "topMarginMm": 4,
+  "background": { "kind": "white", "minLuma": 215, "maxStd": 25 },
+  "expression": { "mouthOpen": false, "smile": false, "eyesOpen": true },
+  "checks": {
+    "faceCount": true,
+    "headLength": true,
+    "resolution": true,
+    "sharpness": true,
+    "tilt": true,
+    "expression": true,
+    "background": true,
+    "shadow": true,
+    "manual": ["crownLine", "glasses", "lenses", "noHat", "eyesUncovered", "takenWithin6Months"]
+  },
+  "digital": {
+    "px": [827, 945],
+    "wRange": [827, 2400],
+    "hRange": [945, 2743],
+    "format": "jpeg",
+    "maxKB": 1000,
+    "dpi": 600,
+    "unofficial": ["px", "range", "maxKB", "dpi", "format"]
+  },
+  "print": { "sheetIn": [6, 4], "sheetPx": [3600, 2400], "cols": 4, "rows": 2, "cutLines": true, "dpi": 600 },
+  "allowedFixes": { "rotate": { "maxDeg": 6 } },
+  "presentation": {
+    "nextSteps": "schengenTravel",
+    "diagram": "none"
+  },
+  "notes": {
+    "ko": "주한이탈리아대사관 비자 서류 목록(유학·워킹홀리데이·취업·관광): 가로 35mm×세로 40mm, 흰 배경, 6개월 이내 여권용 사진 1장, ICAO 사진 지침을 따름. 대사관 목록에 얼굴 길이의 mm 값은 없음. 이탈리아 영사관이 올린 ICAO 사진 지침(이탈리아어)은 얼굴이 사진의 70~80%라고 적어, 세로 40mm의 70~80%인 28~32mm(목표 30mm)로 맞춤(사진패스 권장). 대사관이 건 ICAO 원문 PDF는 접속이 막혀 직접 읽지 못함. 어린이의 얼굴 길이, 인화 해상도, 픽셀·용량 기준도 없어 독일 기준과 같은 600dpi로 만듦(827×945px, 1MB 이하, 사진패스 권장)",
+    "en": "Embassy of Italy in Seoul visa checklists (study, working holiday, work, tourism): one passport-style photo, 35 mm wide by 40 mm high, white background, taken within 6 months, following the ICAO photograph guidelines. The checklists give no head size in mm. The ICAO guidelines published in Italian by Italian consulates say the face takes up 70-80% of the photo, so the head is 28-32 mm, 70-80% of 40 mm (aim 30 mm, our choice). The ICAO PDF the embassy links to could not be opened. No child head size, print resolution, pixel or file size rule: 827x945 px (600 dpi) under 1 MB is our choice"
+  },
+  "source": "https://ambseoul.esteri.it/wp-content/uploads/2026/09/Studio.rev_.pdf",
+  "checkedAt": "2026-12-26"
+}

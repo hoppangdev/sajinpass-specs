@@ -549,7 +549,8 @@
             "topik",
             "hskOffice",
             "unitedStates",
-            "india"
+            "india",
+            "netherlands"
           ]
         },
         "banned": {
@@ -626,7 +627,8 @@
           "enum": [
             "de",
             "uk",
-            "au"
+            "au",
+            "nl"
           ]
         },
         "diagram": {
@@ -652,6 +654,7 @@
             "australia",
             "driver",
             "historyExam",
+            "netherlands",
             "uk"
           ]
         },
