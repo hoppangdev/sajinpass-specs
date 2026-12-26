@@ -32,7 +32,7 @@
   "allowedFixes": { "rotate": { "maxDeg": 6 } },
   "useRules": {
     "basis": "driver",
-    "banned": ["background", "brightness", "pad"]
+    "banned": ["background", "brightness", "enhance", "pad"]
   },
   "presentation": {
     "paperCopy": "driver",

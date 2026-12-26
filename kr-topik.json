@@ -33,7 +33,7 @@
   },
   "print": { "sheetIn": [6, 4], "sheetPx": [1800, 1200], "cols": 4, "rows": 2, "cutLines": true },
   "allowedFixes": { "rotate": { "maxDeg": 6 } },
-  "useRules": { "basis": "topik", "banned": ["background", "brightness", "pad"] },
+  "useRules": { "basis": "topik", "banned": ["background", "brightness", "enhance", "pad"] },
   "presentation": {
     "nextSteps": "examUpload",
     "sizeTableSource": "https://www.110.go.kr/data/counselView.do?num=A01_660243"

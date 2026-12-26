@@ -553,18 +553,20 @@
             "residence",
             "topik",
             "hskOffice",
+            "jlptBusan",
             "unitedStates",
             "india",
             "netherlands"
           ]
         },
         "banned": {
-          "description": "원문에서 금지하는 손질. background는 배경 합성, brightness는 밝기 조절, pad는 사진 바깥을 채우는 배경 합성이다.",
+          "description": "원문에서 금지하는 손질. background는 배경 합성, brightness는 밝기 조절, enhance는 자동 화질 보정(선명하게·노이즈·밝기·색·얼굴 그림자·확대 품질), pad는 사진 바깥을 채우는 배경 합성이다.",
           "type": "array",
           "items": {
             "enum": [
               "background",
               "brightness",
+              "enhance",
               "pad"
             ]
           },
