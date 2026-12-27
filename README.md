@@ -68,6 +68,7 @@
 | `print` | 인화 배치: 인화지 크기(inch, px), 행·열 수, 자르는 선 여부, 선택 `dpi`(없으면 300. 원문이 더 높은 인화 해상도를 요구할 때) |
 | `allowedFixes` | 자동으로 고쳐도 되는 것(선택). `rotate.maxDeg`: 눈 높이 기울기가 이 각도 이하이면 바로 세워 자릅니다. 배경·밝기·피부는 규격과 상관없이 자동으로 고치지 않습니다(배경 단색·밝기는 사용자가 켤 때만 도구가 합니다) |
 | `notes` | 언어별 한 줄 요약 |
+| `quotes` | 선택. 규격 값의 근거가 되는 공식 원문 문장(`photoMm`·`headMm`·`background`·`digital`마다 `text`, 낸 곳 `by`, 주소 `source`)과 대조한 날짜 `checkedAt`. 원문을 직접 열어 확인한 문장만 그대로 옮깁니다 |
 | `source`, `sourceDigital` | 규정 원문 링크. 공식 규격은 `source`가 꼭 있어야 합니다 |
 | `checkedAt` | 원문을 마지막으로 확인한 날짜 |
 

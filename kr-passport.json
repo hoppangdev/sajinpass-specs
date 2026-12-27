@@ -39,6 +39,29 @@
     "nextSteps": "passportRenewal",
     "gov24Renewal": true
   },
+  "quotes": {
+    "checkedAt": "2026-12-27",
+    "photoMm": {
+      "text": "여권사진의 크기는 가로 3.5cm X 세로 4.5cm",
+      "by": "외교부",
+      "source": "https://www.passport.go.kr/home/kor/contents.do?menuPos=32"
+    },
+    "headMm": {
+      "text": "머리 길이는 정수리(머리카락을 제외한 머리 최상부)부터 턱까지 3.2~3.6cm 사이인 사진을 제출해야 함",
+      "by": "외교부",
+      "source": "https://www.passport.go.kr/home/kor/contents.do?menuPos=32"
+    },
+    "background": {
+      "text": "배경은 균일하고 잉크 자국이 없는 흰색이며, 테두리가 없어야 함",
+      "by": "외교부",
+      "source": "https://www.passport.go.kr/home/kor/contents.do?menuPos=32"
+    },
+    "digital": {
+      "text": "가로 413 픽셀(pixel), 세로 531 픽셀 사이즈 권장",
+      "by": "외교부",
+      "source": "https://www.passport.go.kr/home/kor/contents.do?menuPos=12"
+    }
+  },
   "notes": {
     "ko": "발급 신청일 기준 6개월 이내 촬영, 무표정, 입 다물기, 컬러렌즈·색안경 금지. 모자·머리띠·머리 덮개로 머리 가림 불가(외교부 여권 사진 규정), 머리카락이 눈·얼굴 윤곽(볼·광대) 가림 불가, 양쪽 눈썹이 각각 70% 이상 보이거나 한쪽 눈썹이 전부 보이고 다른 쪽은 절반 이상 보여야 해요."
   },
