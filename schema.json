@@ -688,6 +688,24 @@
         }
       }
     },
+    "quotes": {
+      "description": "규격 값의 근거가 되는 공식 원문 문장. 원문에서 직접 확인한 문장만 그대로 옮긴다. unofficial에 든 값에는 두지 않는다.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["checkedAt"],
+      "minProperties": 2,
+      "properties": {
+        "checkedAt": {
+          "description": "문장을 원문과 대조한 날짜(YYYY-MM-DD).",
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "photoMm": { "$ref": "#/$defs/quote" },
+        "headMm": { "$ref": "#/$defs/quote" },
+        "background": { "$ref": "#/$defs/quote" },
+        "digital": { "$ref": "#/$defs/quote" }
+      }
+    },
     "notes": {
       "description": "언어별 한 줄 요약.",
       "type": "object",
@@ -730,6 +748,17 @@
     }
   },
   "$defs": {
+    "quote": {
+      "description": "원문 한 문장(또는 그 일부)과 출처.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "by", "source"],
+      "properties": {
+        "text": { "description": "원문 그대로의 문장. 번역하거나 고치지 않는다.", "type": "string", "minLength": 1, "maxLength": 140 },
+        "by": { "description": "원문을 낸 곳의 한국어 이름.", "type": "string", "minLength": 1 },
+        "source": { "description": "문장이 있는 원문 주소.", "type": "string", "pattern": "^https://" }
+      }
+    },
     "examUpload": {
       "type": "object",
       "required": ["accept"],
