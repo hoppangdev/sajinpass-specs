@@ -19,7 +19,7 @@
     "background": true,
     "shadow": true,
     "requireColour": true,
-    "manual": ["crownLine", "glasses", "noHat", "eyesUncovered"]
+    "manual": ["crownLine", "notDocumentPhoto", "glasses", "noHat", "eyesUncovered"]
   },
   "digital": {
     "px": [827, 1063],

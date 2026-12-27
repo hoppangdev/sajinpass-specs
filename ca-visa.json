@@ -17,7 +17,7 @@
     "expression": true,
     "background": true,
     "shadow": true,
-    "manual": ["scan600ppi", "crownLine", "glasses", "lenses", "takenWithin6Months"]
+    "manual": ["scan600ppi", "crownLine", "glasses", "sunglasses", "takenWithin6Months"]
   },
   "digital": {
     "px": [827, 1063],
