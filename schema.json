@@ -226,6 +226,8 @@
               "glasses",
               "noGlasses",
               "lenses",
+              "sunglasses",
+              "notDocumentPhoto",
               "takenWithin6Months",
               "takenWithin3Months",
               "noHat",
