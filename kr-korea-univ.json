@@ -35,6 +35,7 @@
     "diagram": "none",
     "nextSteps": "examUpload"
   },
+  "retouching": "silent",
   "notes": {
     "ko": "고려대 서울캠퍼스 2027학년도 정시모집요강은 최근 3개월 안에 찍은 24KB 이하 증명사진을 요구하고, 크기·형식·배경은 적지 않아요. 3×4cm와 354×472px(300dpi) JPG, 머리 길이와 밝은 단색 배경은 사진패스 권장값이에요."
   },

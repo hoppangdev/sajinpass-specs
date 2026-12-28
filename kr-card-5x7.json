@@ -36,6 +36,7 @@
     "diagram": "none",
     "nextSteps": "resumePrint"
   },
+  "retouching": "silent",
   "notes": {
     "ko": "공식 기준이 없는 관습 크기(명함판 5×7cm). 머리 길이는 반명함판과 같은 비율(사진 높이의 약 75%)로 맞춤(사진패스 권장). 낼 곳의 안내에서 크기와 촬영 시점을 확인해 주세요."
   },

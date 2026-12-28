@@ -35,6 +35,7 @@
   "presentation": {
     "nextSteps": "resumePrint"
   },
+  "retouching": "silent",
   "notes": {
     "ko": "발급 기관 규정이 없는 관습 크기(반명함판 3×4cm). 머리 길이는 여권과 같은 비율(사진 높이의 약 75%)로 맞춤. 지원처 공고에서 촬영 시점과 복장 조건을 확인해 주세요."
   },

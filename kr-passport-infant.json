@@ -39,6 +39,7 @@
     "nextSteps": "firstPassport",
     "gov24Renewal": true
   },
+  "retouching": "refused",
   "notes": {
     "ko": "36개월 이하 영유아는 입을 조금 벌려도 됨. 그 밖에는 성인과 같음(6개월 이내 촬영, 눈을 뜨고 정면, 보호자·사물이 보이지 않게)"
   },
