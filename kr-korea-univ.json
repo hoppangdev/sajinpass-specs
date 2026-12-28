@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-korea-univ",
   "name": "고려대(서울) 정시 원서",
+  "aliases": ["고려대학교", "고대", "대학", "대입", "입시"],
   "unofficial": ["photoMm", "headMm", "background"],
   "audience": "adult",
   "photoMm": [30, 40],

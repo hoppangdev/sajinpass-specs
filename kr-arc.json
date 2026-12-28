@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-arc",
   "name": "외국인등록증·한국 비자",
+  "aliases": ["외국인등록", "등록증", "체류", "연장", "arc"],
   "audience": "adult",
   "photoMm": [35, 45],
   "headMm": { "min": 25, "max": 35, "target": 32 },

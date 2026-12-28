@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-keta",
   "name": "K-ETA (전자여행허가)",
+  "aliases": ["전자여행허가", "한국입국"],
   "unofficial": ["photoMm", "headMm", "background"],
   "audience": "adult",
   "photoMm": [35, 45],

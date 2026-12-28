@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "it-visa",
   "name": "이탈리아 비자",
+  "aliases": ["유럽", "쉥겐", "솅겐", "유학", "italy", "visa"],
   "unofficial": ["headMm"],
   "audience": "adult",
   "photoMm": [35, 40],

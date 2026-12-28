@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "uk-visa",
   "name": "영국 ETA·비자",
+  "aliases": ["영국비자", "워홀", "유학", "uk", "visa"],
   "unofficial": ["photoMm", "headMm"],
   "audience": "adult",
   "photoMm": [35, 45],

@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "jp-visa",
   "name": "일본 비자 (워킹홀리데이·유학·취업)",
+  "aliases": ["워홀", "japan", "visa"],
   "unofficial": ["headMm", "background"],
   "audience": "adult",
   "photoMm": [35, 45],

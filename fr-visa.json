@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "fr-visa",
   "name": "프랑스 비자",
+  "aliases": ["유럽", "쉥겐", "솅겐", "워홀", "유학", "france", "visa"],
   "audience": "adult",
   "photoMm": [35, 45],
   "headMm": { "min": 32, "max": 36, "target": 34 },

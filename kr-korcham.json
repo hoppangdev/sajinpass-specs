@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-korcham",
   "name": "대한상공회의소 자격시험 (컴활·워드 등)",
+  "aliases": ["컴활", "컴퓨터활용능력", "워드프로세서", "전산회계운용사", "상공회의소", "대한상의", "자격증"],
   "unofficial": ["photoMm", "headMm", "background"],
   "audience": "adult",
   "photoMm": [35, 43.75],

@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-education-exam",
   "name": "교육청 지방공무원 원서",
+  "aliases": ["교육청", "교육행정", "교행", "공무원", "시험"],
   "unofficial": ["headMm", "background"],
   "audience": "adult",
   "photoMm": [35, 45],

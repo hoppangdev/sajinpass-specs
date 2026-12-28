@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "us-visa",
   "name": "미국 비자 (DS-160)",
+  "aliases": ["ds160", "유학", "usa", "america", "visa"],
   "audience": "adult",
   "photoMm": [50.8, 50.8],
   "headMm": { "min": 25.4, "max": 35, "target": 31 },

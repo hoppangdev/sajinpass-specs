@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-teps",
   "name": "TEPS",
+  "aliases": ["텝스", "영어시험", "어학시험", "시험"],
   "unofficial": ["headMm", "background"],
   "audience": "adult",
   "photoMm": [30, 40],

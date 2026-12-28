@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "in-visa",
   "name": "인도 비자 (e-Visa)",
+  "aliases": ["evisa", "이비자", "india", "visa"],
   "audience": "adult",
   "photoMm": [50.8, 50.8],
   "headMm": { "min": 25, "max": 35, "target": 33 },

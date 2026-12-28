@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-id",
   "name": "주민등록증",
+  "aliases": ["주민증", "민증", "신분증", "재발급", "분실", "신규"],
   "unofficial": ["headMm"],
   "audience": "adult",
   "photoMm": [35, 45],

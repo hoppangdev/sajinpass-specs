@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-jlpt-busan",
   "name": "JLPT 부산 접수",
+  "aliases": ["일본어능력시험", "일본어시험", "어학시험", "시험"],
   "unofficial": ["headMm", "background"],
   "audience": "adult",
   "photoMm": [30, 40],

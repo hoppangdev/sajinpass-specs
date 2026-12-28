@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "cn-visa",
   "name": "중국 비자",
+  "aliases": ["china", "visa"],
   "audience": "adult",
   "photoMm": [33, 48],
   "headMm": { "min": 28, "max": 33, "target": 31.5 },
