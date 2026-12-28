@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-driver-license",
   "name": "운전면허증 (온라인 갱신·재발급)",
+  "aliases": ["운전면허", "면허증", "면허", "적성검사", "갱신", "재발급"],
   "audience": "adult",
   "photoMm": [35, 45],
   "headMm": { "min": 32, "max": 36, "target": 34 },

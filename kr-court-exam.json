@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-court-exam",
   "name": "법원 시험 원서",
+  "aliases": ["법원직", "법원공무원", "공무원", "법원행정고시", "법무사"],
   "unofficial": ["headMm", "background"],
   "audience": "adult",
   "photoMm": [35, 45],

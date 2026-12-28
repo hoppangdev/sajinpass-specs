@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-toeic",
   "name": "토익 접수",
+  "aliases": ["toeic", "토익시험", "영어시험", "어학시험", "ybm"],
   "audience": "adult",
   "photoMm": [30, 40],
   "headMm": { "min": 25, "max": 36, "target": 28 },

@@ -42,6 +42,16 @@
       "type": "string",
       "minLength": 1
     },
+    "aliases": {
+      "description": "손님이 이 규격을 찾을 때 쓰는 다른 말. 사이트의 규격 찾기만 읽고 화면에는 보이지 않는다.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\S+$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
     "official": {
       "description": "공식 규정이 있는 규격이면 true(기본). false면 발급 기관 규정이 없고 흔히 쓰는 크기를 담은 관습 규격이며, source를 생략할 수 있다.",
       "type": "boolean"

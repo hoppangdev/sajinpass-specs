@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-card-5x7",
   "name": "명함판 (50×70mm)",
+  "aliases": ["명함사진", "명함판사진", "이력서"],
   "official": false,
   "unofficial": ["headMm"],
   "audience": "adult",

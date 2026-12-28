@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-suneung",
   "name": "수능 응시원서",
+  "aliases": ["대학수학능력시험", "수능시험", "수능원서"],
   "audience": "adult",
   "photoMm": [35, 45],
   "headMm": { "min": 32, "max": 36, "target": 34 },

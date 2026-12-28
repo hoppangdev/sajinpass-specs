@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "nl-visa",
   "name": "네덜란드 비자 (MVV)",
+  "aliases": ["유럽", "쉥겐", "솅겐", "netherlands", "visa"],
   "audience": "adult",
   "photoMm": [35, 45],
   "headMm": { "min": 26, "max": 30, "target": 28 },

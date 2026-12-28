@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-resume-3x4",
   "name": "반명함판 (이력서 30×40mm)",
+  "aliases": ["반명함", "증명사진", "취업", "입사지원", "resume"],
   "official": false,
   "unofficial": ["headMm"],
   "audience": "adult",

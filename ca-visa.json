@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "ca-visa",
   "name": "캐나다 비자·워킹홀리데이 (IEC)",
+  "aliases": ["워홀", "유학", "canada", "visa"],
   "audience": "adult",
   "photoMm": [35, 45],
   "headMm": { "min": 31, "max": 36, "target": 34 },

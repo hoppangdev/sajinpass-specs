@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-passport-infant",
   "name": "대한민국 여권 (영유아)",
+  "aliases": ["아기", "아이", "애기", "신생아", "유아", "영아", "갱신", "재발급", "신규", "passport", "baby"],
   "audience": "infant",
   "photoMm": [35, 45],
   "headMm": { "min": 32, "max": 36, "target": 34 },

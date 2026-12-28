@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "au-visa",
   "name": "호주 비자",
+  "aliases": ["워홀", "워킹홀리데이", "유학", "australia", "visa"],
   "unofficial": ["photoMm"],
   "audience": "adult",
   "photoMm": [36, 48],

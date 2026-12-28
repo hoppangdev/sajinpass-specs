@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-history-exam",
   "name": "한국사능력검정시험",
+  "aliases": ["한능검", "한국사", "한국사시험"],
   "unofficial": ["headMm", "background"],
   "audience": "adult",
   "photoMm": [30, 40],

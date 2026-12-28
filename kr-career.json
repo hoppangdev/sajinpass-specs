@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-career",
   "name": "커리어 이력서",
+  "aliases": ["취업", "입사지원"],
   "unofficial": ["photoMm", "headMm", "background"],
   "audience": "adult",
   "photoMm": [30, 40],

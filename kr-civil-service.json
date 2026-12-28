@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-civil-service",
   "name": "국가공무원 채용시스템",
+  "aliases": ["공무원", "공무원시험", "시험", "국가직", "소방", "9급", "7급", "5급", "사이버국가고시센터"],
   "unofficial": ["headMm", "background"],
   "audience": "adult",
   "photoMm": [35, 45],

@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "id": "kr-saramin",
   "name": "사람인 이력서",
+  "aliases": ["취업", "입사지원"],
   "unofficial": ["photoMm", "headMm", "background"],
   "audience": "adult",
   "photoMm": [30, 42],
