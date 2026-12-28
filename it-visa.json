@@ -35,6 +35,8 @@
     "nextSteps": "schengenTravel",
     "diagram": "none"
   },
+  "retouching": "silent",
+  "primaryFile": "print",
   "notes": {
     "ko": "주한이탈리아대사관 비자 서류 목록(유학·워킹홀리데이·취업·관광): 가로 35mm×세로 40mm, 흰 배경, 6개월 이내 여권용 사진 1장, ICAO 사진 지침을 따름. 대사관 목록에 얼굴 길이의 mm 값은 없음. 이탈리아 영사관이 올린 ICAO 사진 지침(이탈리아어)은 얼굴이 사진의 70~80%라고 적어, 세로 40mm의 70~80%인 28~32mm(목표 30mm)로 맞춤(사진패스 권장). 대사관이 건 ICAO 원문 PDF는 접속이 막혀 직접 읽지 못함. 어린이의 얼굴 길이, 인화 해상도, 픽셀·용량 기준도 없어 독일 기준과 같은 600dpi로 만듦(827×945px, 1MB 이하, 사진패스 권장)",
     "en": "Embassy of Italy in Seoul visa checklists (study, working holiday, work, tourism): one passport-style photo, 35 mm wide by 40 mm high, white background, taken within 6 months, following the ICAO photograph guidelines. The checklists give no head size in mm. The ICAO guidelines published in Italian by Italian consulates say the face takes up 70-80% of the photo, so the head is 28-32 mm, 70-80% of 40 mm (aim 30 mm, our choice). The ICAO PDF the embassy links to could not be opened. No child head size, print resolution, pixel or file size rule: 827x945 px (600 dpi) under 1 MB is our choice"

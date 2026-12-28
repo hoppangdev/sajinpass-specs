@@ -38,6 +38,7 @@
     "nextSteps": "examUpload",
     "sizeTableSource": "https://www.110.go.kr/data/counselView.do?num=A01_660243"
   },
+  "retouching": "refused",
   "notes": {
     "ko": "TOPIK 자주 묻는 질문 '사진 규격 안내': 법무부 외국인등록용 사진 규격을 준용해요(가로 3.5cm × 세로 4.5cm, 얼굴 길이 2.5~3.5cm, 6개월 이내 흰 바탕에서 찍은 컬러 정면 사진). 200KB 이내의 JPG·JPEG 파일을 등록하면 수험표와 성적증명서에 나와요. 규격에 맞지 않거나 시험 날 얼굴이 사진과 다르면 응시하지 못하거나 성적이 무효가 될 수 있어요. 공식 안내에서 표준 사진 예시와 본문의 픽셀 표기가 달라요. 사진패스는 표준 사진 예시 크기로 만들어요.",
     "en": "The TOPIK photo guide follows the Ministry of Justice foreigner registration photo rules (3.5x4.5 cm, face length 2.5–3.5 cm, front view in colour against white, taken within six months). Submit a JPG/JPEG of up to 200 KB. The photo appears on the admission ticket and score report. The example and the rules text list different pixel sizes. Sajinpass uses the official example size."

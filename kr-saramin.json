@@ -37,6 +37,7 @@
     "diagram": "none",
     "nextSteps": "resumePrint"
   },
+  "retouching": "silent",
   "notes": {
     "ko": "사람인 고객센터는 이력서 사진을 권장 크기 100×140픽셀, .jpg·.gif, 10MB로 적고, 픽셀이 크면 자동으로 회전되어 등록된다고 해요. 머리 길이(사진 높이의 약 75%), 밝은 단색 배경, 500KB 이하는 사진패스 권장값이에요."
   },
