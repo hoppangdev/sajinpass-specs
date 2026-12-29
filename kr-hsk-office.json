@@ -19,7 +19,7 @@
     "expression": true,
     "background": true,
     "shadow": true,
-    "manual": ["crownLine", "scannedPrint", "glasses", "noHat"]
+    "manual": ["crownLine", "scannedPrint", "glasses", "noHat", "takenRecently"]
   },
   "digital": {
     "frameMm": [30.66667, 40],
@@ -41,8 +41,8 @@
   },
   "retouching": "excessive",
   "notes": {
-    "ko": "HSK한국사무국 자주 묻는 질문은 3×4cm 반명함판을 스캔한 115×150px, 50KB 이상 500KB 이하의 jpg·jpeg 파일만 받는다고 적어요. 디지털카메라로 찍은 셀카, 배경이 있는 사진에서 얼굴만 오려 낸 사진, 옆모습, 모자를 쓴 사진은 쓸 수 없어요. 촬영 기간은 적혀 있지 않아요. 3×4cm와 115×150px은 비율이 조금 달라 인화는 파일의 양옆을 조금 잘라 30×40mm로 배치해요. 머리 길이와 밝은 단색 배경은 사진패스 권장값이에요."
+    "ko": "HSK한국사무국 자주 묻는 질문은 3×4cm 반명함판을 스캔한 115×150px, 50KB 이상 500KB 이하의 jpg·jpeg 파일만 받는다고 적어요. 디지털카메라로 찍은 셀카, 배경이 있는 사진에서 얼굴만 오려 낸 사진, 옆모습, 모자를 쓴 사진은 쓸 수 없어요. 우편·방문 접수 사진은 6개월 안에 찍은 컬러 사진이어야 한다고 적고, 인터넷 접수 답에는 기간이 없어요. HSK 1~2급은 접수할 때 사진을 받지 않아요. 3×4cm와 115×150px은 비율이 조금 달라 인화는 파일의 양옆을 조금 잘라 30×40mm로 배치해요. 머리 길이와 밝은 단색 배경은 사진패스 권장값이에요."
   },
-  "source": "https://www.hsk.or.kr/?c1=600&c2=007&c3=001&lang=kor&p=2&selType=&t=7&testcode=common&txtKeyword=",
-  "checkedAt": "2026-12-25"
+  "source": "https://www.hsk.or.kr/?c1=600&c2=007&c3=001&testcode=common&examcode=hskpbt&t=2",
+  "checkedAt": "2026-12-29"
 }
