@@ -39,10 +39,23 @@
     "diagram": "none",
     "nextSteps": "examUpload"
   },
+  "quotes": {
+    "checkedAt": "2027-01-02",
+    "photoMm": {
+      "text": "증명사진 (3cm×4cm)",
+      "by": "JLPT 부산실시위원회",
+      "source": "https://www.bsjlpt.or.kr/web/examrule/exam_photo.html"
+    },
+    "digital": {
+      "text": "사이즈 : 가로360×세로480",
+      "by": "JLPT 부산실시위원회",
+      "source": "https://www.bsjlpt.or.kr/web/examrule/exam_photo.html"
+    }
+  },
   "retouching": "refused",
   "notes": {
     "ko": "JLPT 부산실시위원회 사진규정은 6개월 안에 찍은 3×4cm 증명사진을, 인터넷 접수 파일은 가로 360×세로 480px, 30~200KB의 jpg·gif·png·bmp로 적어요. 모자, 색안경, 배경이 있는 사진, 수정한 사진은 받지 않아요. 머리 길이와 밝은 단색 배경은 사진패스 권장값이에요."
   },
   "source": "https://www.bsjlpt.or.kr/web/examrule/exam_photo.html",
-  "checkedAt": "2026-12-29"
+  "checkedAt": "2027-01-02"
 }

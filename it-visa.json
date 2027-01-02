@@ -36,6 +36,19 @@
     "nextSteps": "schengenTravel",
     "diagram": "none"
   },
+  "quotes": {
+    "checkedAt": "2027-01-02",
+    "photoMm": {
+      "text": "dimensioni di 35 × 40 mm",
+      "by": "주한 이탈리아대사관",
+      "source": "https://ambseoul.esteri.it/wp-content/uploads/2026/09/Studio.rev_.pdf"
+    },
+    "background": {
+      "text": "Una fotografia formato passaporto recente (scattata da non oltre 6 mesi), con sfondo bianco",
+      "by": "주한 이탈리아대사관",
+      "source": "https://ambseoul.esteri.it/wp-content/uploads/2026/09/Studio.rev_.pdf"
+    }
+  },
   "retouching": "silent",
   "primaryFile": "print",
   "notes": {
@@ -43,5 +56,5 @@
     "en": "Embassy of Italy in Seoul visa checklists (study, working holiday, work, tourism): one passport-style photo, 35 mm wide by 40 mm high, white background, taken within 6 months, following the ICAO photograph guidelines. The checklists give no head size in mm. The ICAO guidelines published in Italian by Italian consulates say the face takes up 70-80% of the photo, so the head is 28-32 mm, 70-80% of 40 mm (aim 30 mm, our choice). The ICAO PDF the embassy links to could not be opened. No child head size, print resolution, pixel or file size rule: 827x945 px (600 dpi) under 1 MB is our choice"
   },
   "source": "https://ambseoul.esteri.it/wp-content/uploads/2026/09/Studio.rev_.pdf",
-  "checkedAt": "2026-12-29"
+  "checkedAt": "2027-01-02"
 }

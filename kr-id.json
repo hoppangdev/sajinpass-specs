@@ -41,10 +41,23 @@
     "nextSteps": "idCardApplication",
     "backgroundText": "whitePreferred"
   },
+  "quotes": {
+    "checkedAt": "2027-01-02",
+    "photoMm": {
+      "text": "가로 3.5센티미터, 세로 4.5센티미터의 모자 등을 쓰지 않은 상반신 사진",
+      "by": "주민등록법 시행령",
+      "source": "https://www.law.go.kr/법령/주민등록법시행령/제36조"
+    },
+    "background": {
+      "text": "배경이 없거나, 흰색 바탕을 권장합니다.(옅은 단일색 배경 가능)",
+      "by": "행정안전부",
+      "source": "https://www.mois.go.kr/frt/sub/a06/b06/IDCard_5/screen.do"
+    }
+  },
   "retouching": "refused",
   "notes": {
     "ko": "6개월 이내에 모자 없이 찍은 상반신 사진을 써요(주민등록법 시행령 제36조). 천연색이 아니면 보완을 요청받을 수 있어요(주민등록법 시행규칙 제9조 제7호). 법령에 머리 길이 기준이 없어 여권 기준(32~36mm)으로 맞춰요. 행정안전부는 흰색 배경을 권장하고 옅은 단색도 허용해요."
   },
   "source": "https://www.law.go.kr/법령/주민등록법시행령/제36조",
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2027-01-02"
 }
