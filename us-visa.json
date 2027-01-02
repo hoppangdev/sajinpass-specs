@@ -41,6 +41,24 @@
   "presentation": {
     "nextSteps": "travelAuthorization"
   },
+  "quotes": {
+    "checkedAt": "2027-01-02",
+    "photoMm": {
+      "text": "it should measure 2 inches square",
+      "by": "미국 국무부",
+      "source": "https://fam.state.gov/fam/09FAM/09FAM030306.html"
+    },
+    "headMm": {
+      "text": "should measure between 1 to 1 3/8 inches (25 mm to 35 mm)",
+      "by": "미국 국무부",
+      "source": "https://fam.state.gov/fam/09FAM/09FAM030306.html"
+    },
+    "background": {
+      "text": "on a white or off-white background",
+      "by": "미국 국무부",
+      "source": "https://fam.state.gov/fam/09FAM/09FAM030306.html"
+    }
+  },
   "retouching": "refused",
   "notes": {
     "ko": "2×2인치 정사각형, 최근 6개월 이내 촬영, 흰색·미색 배경, 무표정에 두 눈을 뜬 정면, 안경 금지(의료 사유 예외), 머리를 가리는 것은 종교 사유만(국무부 비자 업무 지침 9 FAM 303.6-2), 머리 길이는 턱 끝부터 머리 꼭대기까지 사진 높이의 50~69%",

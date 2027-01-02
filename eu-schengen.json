@@ -61,6 +61,24 @@
     "nextSteps": "schengenTravel",
     "childNotes": "de"
   },
+  "quotes": {
+    "checkedAt": "2027-01-02",
+    "photoMm": {
+      "text": "최신 여권사진 1 매 (3,5 x 4,5 cm, 밝은 배경으로, 6 개월 이내촬영)",
+      "by": "주한 독일대사관",
+      "source": "https://seoul.diplo.de/kr-ko/service/visa-einreise/1887970-1887970"
+    },
+    "headMm": {
+      "text": "This corresponds to a height of 32 – 36mm.",
+      "by": "주한 독일대사관",
+      "source": "https://seoul.diplo.de/resource/blob/1887220/6e3eee9fd4d86e16aaefe0e92d809332/fotoanweisung-data.pdf"
+    },
+    "background": {
+      "text": "The background must be one colour and bright (ideally a neutral grey colour)",
+      "by": "주한 독일대사관",
+      "source": "https://seoul.diplo.de/resource/blob/1887220/6e3eee9fd4d86e16aaefe0e92d809332/fotoanweisung-data.pdf"
+    }
+  },
   "retouching": "silent",
   "primaryFile": "print",
   "notes": {
@@ -69,5 +87,5 @@
   },
   "source": "https://seoul.diplo.de/kr-ko/service/visa-einreise/1887970-1887970",
   "sourceDigital": "https://seoul.diplo.de/resource/blob/1887220/6e3eee9fd4d86e16aaefe0e92d809332/fotoanweisung-data.pdf",
-  "checkedAt": "2026-12-29"
+  "checkedAt": "2027-01-02"
 }

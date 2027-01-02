@@ -35,6 +35,24 @@
     "nextSteps": "schengenTravel",
     "diagram": "none"
   },
+  "quotes": {
+    "checkedAt": "2027-01-02",
+    "photoMm": {
+      "text": "Largeur : 3,5 cm / Hauteur : 4,5 cm",
+      "by": "주한 프랑스대사관",
+      "source": "https://kr.diplomatie.gouv.fr/fr/identite/passeport-0"
+    },
+    "headMm": {
+      "text": "entre 3,2 et 3,6 cm (soit 70 à 80% de la photo), du bas du menton au sommet du crâne (hors cheveux)",
+      "by": "주한 프랑스대사관",
+      "source": "https://kr.diplomatie.gouv.fr/fr/identite/passeport-0"
+    },
+    "background": {
+      "text": "Le fond doit être uni, de couleur claire (bleu clair ou gris clair).",
+      "by": "주한 프랑스대사관",
+      "source": "https://kr.diplomatie.gouv.fr/fr/identite/passeport-0"
+    }
+  },
   "retouching": "silent",
   "primaryFile": "print",
   "notes": {

@@ -36,10 +36,18 @@
     "diagram": "none",
     "nextSteps": "resumePrint"
   },
+  "quotes": {
+    "checkedAt": "2027-01-02",
+    "digital": {
+      "text": "인크루트 이력서 — 150×220px (권장 크기)",
+      "by": "인크루트",
+      "source": "https://lab.incruit.com/editor/photo/"
+    }
+  },
   "retouching": "silent",
   "notes": {
     "ko": "인크루트 사진 변환 도구는 인크루트 이력서 사진을 150×220px(권장 크기)로 적어요. 용량과 형식 기준은 적지 않아 JPG로 만들어요. 머리 길이(사진 높이의 약 75%), 밝은 단색 배경, 500KB 이하는 사진패스 권장값이에요."
   },
   "source": "https://lab.incruit.com/editor/photo/",
-  "checkedAt": "2026-12-25"
+  "checkedAt": "2027-01-02"
 }

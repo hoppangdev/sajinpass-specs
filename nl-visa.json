@@ -44,6 +44,24 @@
     "childNotes": "nl",
     "diagram": "none"
   },
+  "quotes": {
+    "checkedAt": "2027-01-02",
+    "photoMm": {
+      "text": "Standard format: 35 mm x 45 mm (width x height).",
+      "by": "네덜란드 정부",
+      "source": "https://www.netherlandsworldwide.nl/passport-id-card/photo-requirements"
+    },
+    "headMm": {
+      "text": "Ages 11 and above: between 26 mm and 30 mm from chin to crown.",
+      "by": "네덜란드 정부",
+      "source": "https://www.netherlandsworldwide.nl/passport-id-card/photo-requirements"
+    },
+    "background": {
+      "text": "light grey, light blue or white",
+      "by": "네덜란드 정부",
+      "source": "https://www.netherlandsworldwide.nl/passport-id-card/photo-requirements"
+    }
+  },
   "retouching": "refused",
   "primaryFile": "print",
   "notes": {
@@ -51,5 +69,5 @@
     "en": "Dutch government photo requirements (NetherlandsWorldwide, Photo specification guidelines 2020): 35 mm wide by 45 mm high, chin to crown 26-30 mm from age 11 and 19-30 mm up to age 10, face width 16-20 mm excluding ears, colour, within 6 months, plain white, light grey or light blue background, unaltered by computer software, not a reproduction, printed on smooth photo paper at 400 dpi or more. Children under 6 are exempt from level eyes, untilted head, straight shoulders, neutral expression, looking at the camera and closed mouth, but closed eyes are not allowed. The head must be centred, with no margin given, so we leave 8.5 mm above and below. No pixel or file size rule: 827x1063 px (600 dpi) under 1 MB is our choice. No automatic straightening. Used for the MVV visa sticker at the embassy in Seoul"
   },
   "source": "https://www.netherlandsworldwide.nl/passport-id-card/photo-requirements",
-  "checkedAt": "2026-12-29"
+  "checkedAt": "2027-01-02"
 }

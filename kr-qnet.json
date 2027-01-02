@@ -54,6 +54,14 @@
     "diagram": "none",
     "nextSteps": "examUpload"
   },
+  "quotes": {
+    "checkedAt": "2027-01-02",
+    "digital": {
+      "text": "크기 → 300 X 400 픽셀 이상",
+      "by": "큐넷",
+      "source": "https://www.q-net.or.kr/cst002.do?id=cst00202&gSite=Q&gId=&artlSeq=1000033"
+    }
+  },
   "retouching": "silent",
   "notes": {
     "ko": "큐넷 원서접수 유의사항은 6개월 안에 찍은 3.5×4.5cm 컬러 상반신 정면 사진을, 사진등록 FAQ는 300×400px 이상 JPG를, 큐넷 길라잡이는 200KB 이하를 적어요. 머리 길이와 밝은 단색 배경, 413×531px(300dpi)은 사진패스 권장값이에요."
